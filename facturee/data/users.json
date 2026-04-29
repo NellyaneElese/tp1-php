@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "username": "admin",
+        "password": "$2y$10$aXAnn4aknEGvx1WrCRYs4.qs\/H8drnfBgbRQ4gVwLuf4kLWne0Tp6",
+        "role": "admin",
+        "active": true
+    },
+    {
+        "id": 2,
+        "username": "manager",
+        "password": "$2y$10$FPZHHo8Gk5726DXQebqyXeKjjTy1kt\/BK.0KUgeQUE030ShbvJNEm",
+        "role": "manager",
+        "active": true
+    },
+    {
+        "id": 3,
+        "username": "cashier",
+        "password": "$2y$10$V\/JoS9poeN2W73VzElzFY.noRj9G.psSClsZfV3y9\/d7i73P8Kn0C",
+        "role": "cashier",
+        "active": true
+    }
+]
